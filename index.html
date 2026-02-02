@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Controle Thiago</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#3b1d6b">
+
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+
+<header>
+  <h1>Controle Thiago</h1>
+  <p>Controle Financeiro de Empréstimos</p>
+</header>
+
+<main>
+
+<section class="dashboard">
+  <div class="card">
+    <h3>Total Investido</h3>
+    <span id="totalInvestido">R$ 0,00</span>
+  </div>
+  <div class="card">
+    <h3>Total Recebido</h3>
+    <span id="totalRecebido">R$ 0,00</span>
+  </div>
+  <div class="card highlight">
+    <h3>Lucro Líquido</h3>
+    <span id="lucroLiquido">R$ 0,00</span>
+  </div>
+</section>
+
+<div class="chart-box">
+  <canvas id="financeChart"></canvas>
+</div>
+
+<section class="form-box">
+  <h2>Novo Empréstimo</h2>
+
+  <input id="nome" placeholder="Nome do Cliente">
+  <input id="valor" type="number" placeholder="Valor Emprestado">
+  <input id="juros" type="number" placeholder="Taxa de Juros (%)">
+  <input id="parcelas" type="number" placeholder="Quantidade de Parcelas">
+
+  <select id="tipo">
+    <option value="mensal">Mensal</option>
+    <option value="semanal">Semanal</option>
+  </select>
+
+  <button onclick="addCliente()">Cadastrar Cliente</button>
+</section>
+
+<section>
+  <h2>Clientes</h2>
+  <div id="clientes"></div>
+</section>
+
+</main>
+
+<script src="app.js"></script>
+<script>
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("service-worker.js");
+  }
+</script>
+
+</body>
+</html>
