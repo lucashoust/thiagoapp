@@ -1,87 +1,53 @@
+
 body {
-  margin: 0;
-  background: #0b061a;
-  color: #fff;
-  font-family: "Segoe UI", sans-serif;
+margin:0;
+font-family:Segoe UI, sans-serif;
+background:#0b061a;
+color:#fff;
 }
-
 header {
-  background: linear-gradient(135deg, #3b1d6b, #1a0c33);
-  padding: 20px;
-  text-align: center;
+text-align:center;
+padding:20px;
+background:#160a33;
 }
-
-main {
-  padding: 20px;
-}
-
+.app {max-width:900px;margin:auto;}
 .dashboard {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-  gap: 15px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:15px;
+padding:15px;
 }
-
 .card {
-  background: #1a0c33;
-  padding: 15px;
-  border-radius: 12px;
-  box-shadow: 0 0 15px rgba(120, 0, 255, 0.3);
-  text-align: center;
+background:#1e0f3f;
+padding:20px;
+border-radius:12px;
+box-shadow:0 0 15px rgba(160,90,255,0.3);
 }
-
-.card span {
-  font-size: 1.4em;
-  color: #b58cff;
+.lucro {border:1px solid #a05aff;}
+.form-section, .clientes {
+padding:15px;
 }
-
-.highlight {
-  border: 2px solid #7f3cff;
-}
-
-.chart-box {
-  background: #120726;
-  margin: 20px 0;
-  padding: 20px;
-  border-radius: 12px;
-}
-
-.form-box {
-  background: #120726;
-  padding: 20px;
-  border-radius: 12px;
-  margin-bottom: 20px;
-}
-
 input, select, button {
-  width: 100%;
-  padding: 10px;
-  margin-top: 10px;
-  border-radius: 8px;
-  border: none;
-  background: #1a0c33;
-  color: white;
+width:100%;
+padding:10px;
+margin:8px 0;
+border-radius:8px;
+border:none;
 }
-
 button {
-  background: #7f3cff;
-  cursor: pointer;
+background:#7a3cff;
+color:white;
+cursor:pointer;
 }
-
-button:hover {
-  background: #9a5cff;
-}
-
+button:hover {background:#9b5cff;}
 .cliente {
-  background: #120726;
-  padding: 15px;
-  margin-bottom: 10px;
-  border-radius: 10px;
+background:#1e0f3f;
+padding:15px;
+border-radius:10px;
+margin-bottom:10px;
 }
-
-.atrasado {
-  border: 2px solid red;
-}
-
-.emdia {
-  border: 2px solid #00ff88;
+.atrasado {border:2px solid red;}
+.actions button {
+width:auto;
+margin-right:5px;
 }

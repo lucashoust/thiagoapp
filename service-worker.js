@@ -1,20 +1,7 @@
-const CACHE_NAME = "loan-pwa-cache";
-const FILES = [
-  "./",
-  "./index.html",
-  "./style.css",
-  "./app.js",
-  "./manifest.json"
-];
 
-self.addEventListener("install", e => {
-  e.waitUntil(
-    caches.open(CACHE_NAME).then(cache => cache.addAll(FILES))
-  );
+self.addEventListener('install', e=>{
+e.waitUntil(caches.open('loan-cache').then(c=>c.addAll(['./','index.html','style.css','app.js'])));
 });
-
-self.addEventListener("fetch", e => {
-  e.respondWith(
-    caches.match(e.request).then(res => res || fetch(e.request))
-  );
+self.addEventListener('fetch', e=>{
+e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request)));
 });
